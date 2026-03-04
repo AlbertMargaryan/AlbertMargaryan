@@ -7,10 +7,10 @@
 
 - 🌐 Freelance Front-end Developer | 💼 Actively seeking 2026 winter internships!
 - 📚 Currently honing skills in Javascript, React, Python, and more
-- 🎓 First-Year Honours Bachelor of Science in Computer Science @ Toronto Metropolitan University
+- 🎓 Third-Year Honours Bachelor of Science in Computer Science @ Toronto Metropolitan University
 - 🌐 Experienced in developing and designing visually appealing and responsive frontend components
 - 📚 Continuously expanding skills and staying updated on industry trends
-<!--🔗 [Portfolio](your-portfolio-link) | 📧 your-email@gmail.com -->
+-🔗 [Portfolio](https://albertmargaryan.github.io/AlbertMargaryan/) | 📧 albertmargaryan2004@gmail.com
 
 
 ## :email: Find me on:
